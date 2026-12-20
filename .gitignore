@@ -1,0 +1,18 @@
+# Verification screenshots & local image assets (excluded to keep private org data out of git)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+
+# Legacy Stylus CSS and earlier Monitor draft iterations
+*.user.css
+informatica-monitor-v[1-8]*.user.js
+informatica-monitor-all-in-one.user.js
+informatica-monitor-dates-24h.user.js
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
